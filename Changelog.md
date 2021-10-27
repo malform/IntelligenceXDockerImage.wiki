@@ -1,4 +1,4 @@
-# 10.21 (October)
+# October 2021
 
 Docker SHA256: `90865a057a717c1bb6dbef1d501b76d9b313b21b26d02e7db556367bfdaa9615`
 
