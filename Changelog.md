@@ -4,7 +4,16 @@ Docker SHA256: `90865a057a717c1bb6dbef1d501b76d9b313b21b26d02e7db556367bfdaa9615
 
 Git Commit: `6775ec8`
 
-* Upgrade to [3.10.0-slim-buster](https://hub.docker.com/_/python) Python Runtime .
-* Upgrade to pip 21.3.1
-* Upgrade the `maltego-trx` [d315b059cbbbb69f4a903a7e40476cbb3d1bb70f](https://github.com/paterva/maltego-trx/commit/d315b059cbbbb69f4a903a7e40476cbb3d1bb70f) Python Package.
-* Upgrade the `SDK` [04c4313b7d03a6e8ff4f7f717274bd4c06f5127f](https://github.com/IntelligenceX/SDK/commit/04c4313b7d03a6e8ff4f7f717274bd4c06f5127f) Python Package.
+* Upgrade to `3.10.0`Python Runtime reusing the [3.10.0-slim-buster](https://hub.docker.com/_/python) "Official" Docker Image.
+* Upgrade to pip `21.3.1`.
+* Upgrade the `maltego-trx` Python Package to [d315b059cbbbb69f4a903a7e40476cbb3d1bb70f](https://github.com/paterva/maltego-trx/commit/d315b059cbbbb69f4a903a7e40476cbb3d1bb70f).
+* Upgrade the `SDK` Python Package to [04c4313b7d03a6e8ff4f7f717274bd4c06f5127f](https://github.com/IntelligenceX/SDK/commit/04c4313b7d03a6e8ff4f7f717274bd4c06f5127f).
+
+# November 2021
+
+Docker SHA256: `201d97087f0b76080e445ade633eb3061f8640235775388974769ca52a6c35af`
+
+Git Commit: `1805252`
+
+* Upgrade to [Debian Bullseye](https://www.debian.org/releases/bullseye/) reusing the [3.10.0-slim-bullseye](https://github.com/docker-library/python/blob/8e591562e4e9ea0c2ab27d428918007abbc688a1/3.10/bullseye/slim/Dockerfile) "Official" Docker Image.
+* Upgrade the `SDK` Python Package to [f2f7df0](https://github.com/IntelligenceX/SDK/commit/f2f7df08517857a0ab9ba606aefdcb6169cf7c3f).
