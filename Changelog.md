@@ -17,3 +17,7 @@ Git Commit: `1805252`
 
 * Upgrade to [Debian Bullseye](https://www.debian.org/releases/bullseye/) reusing the [3.10.0-slim-bullseye](https://github.com/docker-library/python/blob/8e591562e4e9ea0c2ab27d428918007abbc688a1/3.10/bullseye/slim/Dockerfile) "Official" Docker Image.
 * Upgrade the `SDK` Python Package to [f2f7df0](https://github.com/IntelligenceX/SDK/commit/f2f7df08517857a0ab9ba606aefdcb6169cf7c3f).
+
+# December 2021
+
+* Upgrade to `3.10.1`Python Runtime reusing the [3.10.1-slim-buster](https://hub.docker.com/_/python) "Official" Docker Image.
