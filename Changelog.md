@@ -20,6 +20,8 @@ Git Commit: `1805252`
 
 # December 2021
 
+Git Commit: `180d9c2`
+
 Docker SHA256: `739cee90c8bfd6170e0e75285580e76bd3cc77d6ae8c20f8c0b50b2e11fbedec`
 
 * Upgrade to `3.10.1`Python Runtime reusing the [3.10.1-slim-buster](https://hub.docker.com/_/python) "Official" Docker Image.
