@@ -26,3 +26,11 @@ Docker SHA256: `739cee90c8bfd6170e0e75285580e76bd3cc77d6ae8c20f8c0b50b2e11fbedec
 
 * Upgrade to `3.10.1`Python Runtime reusing the [3.10.1-slim-buster](https://hub.docker.com/_/python) "Official" Docker Image.
 * Upgrade the `maltego-trx` Python Package to [7e468e4b1ad729454711800f35d0c10019c136a6](https://github.com/paterva/maltego-trx/commit/7e468e4b1ad729454711800f35d0c10019c136a6).
+
+# January 2022
+
+Git Commit: `ef905a5`
+
+Docker SHA256: `e746c7589cdf0838425b72059c24a1398c2a756a5f0bdcf0dc4b20863cae59f4`
+
+* Upgrade to Python 3.10.2
