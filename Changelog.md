@@ -34,3 +34,10 @@ Git Commit: `ef905a5`
 Docker SHA256: `e746c7589cdf0838425b72059c24a1398c2a756a5f0bdcf0dc4b20863cae59f4`
 
 * Upgrade to Python 3.10.2
+
+# February 2022
+
+Git Commit: `f03d1ec`
+
+Docker SHA256: `8918d49dd890001c317a1b5a4443534b7b7fae16ba2e43e57ad5712fa7eae302`
+
