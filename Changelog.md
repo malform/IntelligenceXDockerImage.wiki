@@ -52,3 +52,11 @@ Git Commit: `b30d498a638c58c162c5eed9684d6d3e484d49ec`
 Docker SHA256: `e7c0efdf9b323fe97d40993d5c48c15e91f295f71a137fed72a8e3e3eb3c7023`
 
 * Update `pip` minor release to 20.0.4
+
+# May 2022
+
+Git Commit: `784d693`
+
+Docker SHA256: `1c44b8206d937a3a558b2b8a034e827fea06e65d63735caddf8834b7e79820fd`
+
+
