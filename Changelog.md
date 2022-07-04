@@ -59,4 +59,12 @@ Git Commit: `784d693`
 
 Docker SHA256: `1c44b8206d937a3a558b2b8a034e827fea06e65d63735caddf8834b7e79820fd`
 
+# June 2022
 
+Git Commit: `1dddcfcf1bec06990431fd0873222eab93e1a936`
+
+# July 2022
+
+Git Commit: `19f066f78c66c555cb1ce7f5507e8f919386426e`
+
+* Upgrade @IntelligenceX `SDK` Source Code to Git Commit [13ef4da37da979fdac0a2168501eeeea2e05947b](https://github.com/IntelligenceX/SDK/commit/13ef4da37da979fdac0a2168501eeeea2e05947b)
