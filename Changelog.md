@@ -67,4 +67,10 @@ Git Commit: `1dddcfcf1bec06990431fd0873222eab93e1a936`
 
 Git Commit: `19f066f78c66c555cb1ce7f5507e8f919386426e`
 
-* Upgrade @IntelligenceX `SDK` Source Code to Git Commit [13ef4da37da979fdac0a2168501eeeea2e05947b](https://github.com/IntelligenceX/SDK/commit/13ef4da37da979fdac0a2168501eeeea2e05947b)
+Upgrade
+
+- @IntelligenceX `SDK` Source Code to Git Commit [802ab2ee1b3e5ab81809d8441d7adb725ae56e4e1692224866d2bd00edeb6441](https://github.com/IntelligenceX/SDK/commit/802ab2ee1b3e5ab81809d8441d7adb725ae56e4e1692224866d2bd00edeb6441)
+- [Pip](https://pypi.org/project/pip/#history) 
+
+
+
