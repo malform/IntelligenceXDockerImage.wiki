@@ -70,7 +70,13 @@ Git Commit: `19f066f78c66c555cb1ce7f5507e8f919386426e`
 Upgrade
 
 - @IntelligenceX `SDK` Source Code to Git Commit [802ab2ee1b3e5ab81809d8441d7adb725ae56e4e1692224866d2bd00edeb6441](https://github.com/IntelligenceX/SDK/commit/802ab2ee1b3e5ab81809d8441d7adb725ae56e4e1692224866d2bd00edeb6441)
-- [Pip](https://pypi.org/project/pip/#history) 
+- [Pip v22.2.1](https://pypi.org/project/pip/#history) 
 
+# August 2022
+
+Upgrade
+
+- [Python 3.10.6](https://hub.docker.com/layers/python/library/python/3.10.6-slim-bullseye/images/sha256-f34840883c6468a71cae0a6d4a3e25bb39ab7fa2fc3565a76b6b9a0c0bfbf4a2)
+- [Pip v22.2.2](https://pypi.org/project/pip/#history) 
 
 
